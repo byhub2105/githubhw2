@@ -45,37 +45,19 @@
 #             self.__charge = value
 #         else:
 #             print("Заряд повинен бути від 0 до 100")
-# # 4 завдання
-# class Speaker:
-#     def __init__(self, volume=5):
-#         self.__volume = 5
-#         self.volume = volume
+# 4 завдання
+class Speaker:
+    def __init__(self, volume=5):
+        self.__volume = 5
+        self.volume = volume
 
-#     @property
-#     def volume(self):
-#         return self.__volume
+    @property
+    def volume(self):
+        return self.__volume
 
-#     @volume.setter
-#     def volume(self, value):
-#         if 0 <= value <= 10:
-#             self.__volume = value
-#         else:
-#             print("Гучність повинна бути від 0 до 10")
-# # 5 завдання
-# class Character:
-#     def __init__(self, health=100):
-#         self.__health = health
-
-#     def damage(self, amount):
-#         if amount > 0:
-#             self.__health -= amount
-#             if self.__health < 0:
-#                 self.__health = 0
-
-#     def heal(self, amount):
-#         if amount > 0:
-#             self.__health += amount
-
-#     @property
-#     def health(self):
-#         return self.__health
+    @volume.setter
+    def volume(self, value):
+        if 0 <= value <= 10:
+            self.__volume = value
+        else:
+            print("Гучність повинна бути від 0 до 10")
