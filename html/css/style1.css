@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.flex{
+    display: flex;
+}
+.container{
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 906px;
+    width: 100%;
+}
+ul{
+    list-style: none;
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+:root{
+    --main-color: #626262
+}
+/*---------------------------- header----------------------------- */
+.header-menu{
+    justify-content: center;
+    gap: 140px;
+    margin-top: 71px;
+}
+li{
+    font-size: 19px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.header-item:nth-child(1) {
+    color: #3FAA3F;
+}
+/*---------------------------- main----------------------------- */
+.sec1-wrap{
+    margin-top: 92px;
+    gap: 62px;
+}
+.sec1-text{
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight:300;
+        font-style: normal;
+        margin-top: 62px;
+}
+.sec2-wrap{
+    gap: 65px;
+    margin-top: 132px;
+}
+.sec2-text{
+    margin-top: 32px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+.sec3-wrap{
+    gap: 63px;
+    margin-top: 128px;
+            font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight:300;
+        font-style: normal;
+}
+.sec3-text{
+    margin-top: 32px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+button{
+    width: 165px;
+    height: 60px;
+    margin-top: 94px;
+    margin-bottom: 66px;
+    margin-left: 357px;
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
